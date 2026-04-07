@@ -1,0 +1,44 @@
+/* css styles */
+
+/* Background Color */
+body {
+background-color: #CCFFFF
+}
+
+/* Scroll Control */
+html {
+  scroll-behavior: smooth;
+}
+
+.tech-stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+/* Badge Setting */
+.badge {
+  padding: 8px 14px;
+  font-weight: 600;
+  font-size: 14px;
+  border-radius: 4px;
+  color: white;
+}
+
+/* Colors for Badges */
+.html { background: #e34c26; }
+.css { background: #264de4; }
+.js { background: #f7df1e; color: black; }
+.node { background: #3c873a; }
+.express { background: #000000; }
+.hf { background: #f4c430; color: black; }
+.vscode { background: #007acc; }
+.figma { background: #f24e1e; }
+.python { background: #3776AB; color: white; }  
+.pytorch { background: #EE4C2C; color: white; } 
+.fastapi { background: #009688; color: white; }
+.rest { background: #0088CC; color: white; }
+.swagger { background: #85EA2D; color: black; }
+.docker { background: #2496ED; color: white; }
+

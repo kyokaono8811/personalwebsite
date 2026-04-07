@@ -1,0 +1,102 @@
+---
+title: "Kyoka Ono"
+---
+
+## About Me
+
+::::: columns
+::: {.column width="35%"}
+![](photos/kyokaono_photo.jpg){width="250px"}
+:::
+
+::: {.column width="40%"}
+I'm currently pursuing an MS in Health Data Science at the University of Michigan School of Public Health, within the Department of Biostatistics. I completed my undergraduate studies in Japan, majoring in Mathematics with a minor in Biology. I also studied Statistics & Data Science at UCLA during my junior year. My research interests ranges from Clinical Natural Language Processing to the application of Machine Learning/Deep Learning methods to health and sports data. 
+:::
+:::::
+
+<br>
+
+## Projects
+
+### Exploratory Analysis of Injuries in Female Soccer Players
+
+Coming Soon... 
+
+<br>
+
+### Dachshund Journal Calendar **[[Github]](https://github.com/kyokaono8811/dachshund-journal-calendar-.git)**
+
+::: tech-stack
+[HTML5]{.badge .html} [CSS3]{.badge .css} [JavaScript]{.badge .js} [Node.js]{.badge .node} [Express]{.badge .express} [HuggingFace]{.badge .hf} [VS Code]{.badge .vscode} [Figma]{.badge .figma}
+:::
+
+Developed a dachshund themed gratitude journal to track weekly emotional insights. Integrated AI model (RoBERTa model) to perform real time sentiment analysis on user journal entries classifying emotional tone (positive/negative/neutral). Visualized weekly emotion trends using custom data visualization, processing time-series sentiment data to generate interative line charts and pie charts. 
+
+<center><img src="photos/calendar_sample.png" width="400px"></center>
+
+<br>
+
+<center><img src="calendar_sample_2.png" width="400px"></center>
+
+<br>
+
+### OMI Risk Classification on ECG Data **[[Github]](https://github.com/kyokaono8811/omi_risk_classification.git)**
+
+::: tech-stack
+[Python]{.badge .python} [PyTorch]{.badge .pytorch}
+:::
+
+Evaluated machine learning models (Logistic Regression, SVM, Gradient Boosting, Random Forest) and a Recurrent Neural Network (RNN) to classify the risk of occlusion myocardial infarction (OMI) using ECG data. Compared model performance using clinically relevant metrics (Recall, F1 score, AUROC) under class imbalance. 
+
+<center><img src="heart_sample.png" width="400px"></center>
+
+<br>
+
+<center><img src="heart_sample_2.png" width="400px"></center>
+
+<br>
+
+### Named Entity Recognition API **[[Github]](https://github.com/kyokaono8811/chemical_disease_ner_api.git)**
+
+::: tech-stack
+[Python]{.badge .python} [PyTorch]{.badge .pytorch} [HuggingFace]{.badge .hf} [FastAPI]{.badge .fastapi} [REST API]{.badge .rest} [Swagger UI]{.badge .swagger} [Docker]{.badge .docker}
+:::
+
+Fine-tuned BERT model using LoRA on BC5CDR dataset for Chemical/Disease Named Entity Recognition task, and deployed REST API using Fast API with Swagger UI for interactive API testing, serving real time NER predictions and automatic OpenAPI documentation. Also containerized the application with Docker, enabling one command deployment across multiple cloud platforms. 
+
+<center><img src="ner.png" width="500px"></center>
+
+<br>
+
+<center><img src="ner_2.png" width="500px"></center>
+
+<br>
+
+## Publications
+
+Text Serialization and Their Relationship with the Conventional Paradigms of Tabular Machine Learning [[pdf]](https://arxiv.org/pdf/2406.13846)
+
+Ono, K.\*, Lee, S. A.\*
+
+*ICML AI4Science Workshop, 2024*
+
+Clinical decision support using pseudo-notes from multiple streams of EHR data [[pdf]](https://www.nature.com/articles/s41746-025-01777-x.pdf)
+
+Lee, S.A., Jain, S., Chen, A., Ono, K., Rudas, A., Fang, J., &Chiang, J.N. 
+
+*NPJ Digital Medicine Interdisciplinary Journal, 2025*
+
+## Interests
+
+Grew up playing soccer and track (800m, 1500m) and I still like to stay involved in these sports to this day! I am currently training to run longer distance for the upcoming races!
+
+<center><img src="soccer_photo.png" width="200px"></center>
+
+<br>
+
+<center><img src="track_photo.jpg" width="300px"></center>
+
+
+
+
+

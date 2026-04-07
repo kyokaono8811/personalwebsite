@@ -1,0 +1,65 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Kyoka Ono",
+    "section": "",
+    "text": "I’m currently pursuing an MS in Health Data Science at the University of Michigan School of Public Health, within the Department of Biostatistics. I completed my undergraduate studies in Japan, majoring in Mathematics with a minor in Biology. I also studied Statistics & Data Science at UCLA during my junior year. My research interests ranges from Clinical Natural Language Processing to the application of Machine Learning/Deep Learning methods to health and sports data."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site\n\n1 + 1\n\n[1] 2"
+  },
+  {
+    "objectID": "index.html#built-with",
+    "href": "index.html#built-with",
+    "title": "Kyoka’s Personal Website",
+    "section": "Built with",
+    "text": "Built with\n\nHTML5 CSS3 JavaScript Node.js Express HuggingFace VS Code Figma"
+  },
+  {
+    "objectID": "index.html#dachshund-project-calendar",
+    "href": "index.html#dachshund-project-calendar",
+    "title": "Kyoka’s Personal Website",
+    "section": "Dachshund Project Calendar:",
+    "text": "Dachshund Project Calendar:\nDeveloped a dachshund themed gratitude journal integrating AI model to track weekly emotional insights.\n\n\n\n\n\nJournal Page\n\n\n\n\n\n\nTracker Page\n\n\n\n\n\nBuilt with\n\nHTML5 CSS3 JavaScript Node.js Express HuggingFace VS Code Figma"
+  },
+  {
+    "objectID": "index.html#about-me",
+    "href": "index.html#about-me",
+    "title": "Kyoka Ono",
+    "section": "",
+    "text": "I’m currently pursuing an MS in Health Data Science at the University of Michigan School of Public Health, within the Department of Biostatistics. I completed my undergraduate studies in Japan, majoring in Mathematics with a minor in Biology. I also studied Statistics & Data Science at UCLA during my junior year. My research interests ranges from Clinical Natural Language Processing to the application of Machine Learning/Deep Learning methods to health and sports data."
+  },
+  {
+    "objectID": "index.html#projects",
+    "href": "index.html#projects",
+    "title": "Kyoka Ono",
+    "section": "Projects",
+    "text": "Projects\n\nExploratory Analysis of Injuries in Female Soccer Players\nComing Soon…\n\n\n\nDachshund Journal Calendar [Github]\n\nHTML5 CSS3 JavaScript Node.js Express HuggingFace VS Code Figma\n\nDeveloped a dachshund themed gratitude journal to track weekly emotional insights. Integrated AI model (RoBERTa model) to perform real time sentiment analysis on user journal entries classifying emotional tone (positive/negative/neutral). Visualized weekly emotion trends using custom data visualization, processing time-series sentiment data to generate interative line charts and pie charts.\n\n\n\n\n\n\n\n\n\n\nOMI Risk Classification on ECG Data [Github]\n\nPython PyTorch\n\nEvaluated machine learning models (Logistic Regression, SVM, Gradient Boosting, Random Forest) and a Recurrent Neural Network (RNN) to classify the risk of occlusion myocardial infarction (OMI) using ECG data. Compared model performance using clinically relevant metrics (Recall, F1 score, AUROC) under class imbalance.\n\n\n\n\n\n\n\n\n\n\nNamed Entity Recognition API [Github]\n\nPython PyTorch HuggingFace FastAPI REST API Swagger UI Docker\n\nFine-tuned BERT model using LoRA on BC5CDR dataset for Chemical/Disease Named Entity Recognition task, and deployed REST API using Fast API with Swagger UI for interactive API testing, serving real time NER predictions and automatic OpenAPI documentation. Also containerized the application with Docker, enabling one command deployment across multiple cloud platforms."
+  },
+  {
+    "objectID": "index.html#publications",
+    "href": "index.html#publications",
+    "title": "Kyoka Ono",
+    "section": "Publications",
+    "text": "Publications\nText Serialization and Their Relationship with the Conventional Paradigms of Tabular Machine Learning [pdf]\nOno, K.*, Lee, S. A.*\nICML AI4Science Workshop, 2024\nClinical decision support using pseudo-notes from multiple streams of EHR data [pdf]\nLee, S.A., Jain, S., Chen, A., Ono, K., Rudas, A., Fang, J., &Chiang, J.N.\nNPJ Digital Medicine Interdisciplinary Journal, 2025"
+  },
+  {
+    "objectID": "index.html#interest",
+    "href": "index.html#interest",
+    "title": "Kyoka Ono",
+    "section": "Interest",
+    "text": "Interest\nGrew up doing soccer and track (800m, 1500m) and I still like to stay involved in these sports to this day! I am currently training to run longer distance for upcoming races!"
+  },
+  {
+    "objectID": "index.html#interests",
+    "href": "index.html#interests",
+    "title": "Kyoka Ono",
+    "section": "Interests",
+    "text": "Interests\nGrew up playing soccer and track (800m, 1500m) and I still like to stay involved in these sports to this day! I am currently training to run longer distance for the upcoming races!"
+  }
+]

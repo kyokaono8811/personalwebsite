@@ -1,0 +1,28 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Personal Website"
+  navbar:
+    left:
+      - href: index.qmd
+        text: About Me
+      - href: index.qmd#projects 
+        text: Projects
+      - href: index.qmd#publications
+        text: Publications
+      - href: index.qmd#interests
+        text: Interests
+    
+  
+format:
+  html:
+    theme:
+      - cosmo
+      - brand
+    css: styles.css
+    toc: true
+
+editor: visual
+
